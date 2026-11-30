@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-11-30T11:11:15.266485+09:00",
- "count": 3,
+ "count": 4,
  "items": [
   {
    "name": "🎬 릴스 · 현대차 머큐리 콘셉트 세계 최초 공개",
@@ -29,6 +29,16 @@
    "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
    "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
+  },
+  {
+   "name": "[EN] 🖼 카드 · 美 커넥티드카 보안법 처리 임박",
+   "job": "EN_1130_3단_미의회커넥티드차량보안법",
+   "kind": "card",
+   "caption": "The Connected Vehicle Security Act, which would block US sales of connected vehicles using parts or software from adversary countries, is heading for a Senate vote.\n\n· It is a bipartisan bill introduced by Senators Moreno (Republican) and Slotkin (Democrat)\n· The Senate is pushing to pass it by voice vote in December, which requires unanimous consent\n· The original bill would have banned vehicles made by companies more than 15% owned by Chinese interests\n· Chinese investors hold about 80% of Volvo and 20% of Mercedes-Benz, but people involved in the talks said neither brand will be excluded\n· Calls to restrict batteries and related technology were not accepted in negotiations, and the bill includes a sunset clause\n· Chinese-made EVs already face a 100% tariff, and the US-China trade truce, set to end on January 10, is under talks for an extension\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #ConnectedCar #Volvo #MercedesBenz #cars\n",
+   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
+   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
+   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
+   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
   }
  ],
  "by_name": {
@@ -59,6 +69,16 @@
    "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
    "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
+  },
+  "[EN] 🖼 카드 · 美 커넥티드카 보안법 처리 임박": {
+   "name": "[EN] 🖼 카드 · 美 커넥티드카 보안법 처리 임박",
+   "job": "EN_1130_3단_미의회커넥티드차량보안법",
+   "kind": "card",
+   "caption": "The Connected Vehicle Security Act, which would block US sales of connected vehicles using parts or software from adversary countries, is heading for a Senate vote.\n\n· It is a bipartisan bill introduced by Senators Moreno (Republican) and Slotkin (Democrat)\n· The Senate is pushing to pass it by voice vote in December, which requires unanimous consent\n· The original bill would have banned vehicles made by companies more than 15% owned by Chinese interests\n· Chinese investors hold about 80% of Volvo and 20% of Mercedes-Benz, but people involved in the talks said neither brand will be excluded\n· Calls to restrict batteries and related technology were not accepted in negotiations, and the bill includes a sunset clause\n· Chinese-made EVs already face a 100% tariff, and the US-China trade truce, set to end on January 10, is under talks for an extension\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #ConnectedCar #Volvo #MercedesBenz #cars\n",
+   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
+   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
+   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
+   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
   }
  }
 }
