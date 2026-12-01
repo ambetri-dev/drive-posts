@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-01T11:19:00.403680+09:00",
- "count": 5,
+ "count": 6,
  "items": [
   {
    "name": "🎬 릴스 · 현대차 머큐리 콘셉트 세계 최초 공개",
@@ -48,6 +48,15 @@
    "comment": "영상: 제네시스 공식 유튜브 「G70 | Driving | Genesis」 https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 제네시스 G70 마그마 후속 거론",
+   "job": "EN_1201_3단_제네시스G70",
+   "kind": "reel",
+   "caption": "Genesis sees a G70 successor as a good fit for its Magma lineup.\n\n· Ash Cosson, head of product planning at Genesis, spoke about G70 sales and a possible next-generation model at the 2026 LA Auto Show\n· Cosson said a next-generation G70 is not confirmed, but that a successor would suit the Magma lineup\n· He named alignment with next-generation infotainment and electrical/electronic architecture strategy as a key consideration\n· In the US, the G70 ranks third in brand sales after the GV70 and GV80, and has competed with the BMW 3 Series\n· The US-market 2027 G70 drops the 3.3-liter V6 twin-turbo, leaving only a 2.5-liter four-cylinder gasoline turbo with 300 hp and 43.0 kg·m of torque\n· Infiniti ended the Q50 after the 2024 model year, and Buick and Lincoln currently sell no sedans in the US. Genesis has not yet made development or launch plans for the next G70 official\n\n———\n\nSource: GP Korea\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Genesis #G70 #Magma #LAAutoShow\n",
+   "comment": "Video: 제네시스 on YouTube, “G70 | Driving | Genesis” https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
   }
  ],
  "by_name": {
@@ -97,6 +106,15 @@
    "comment": "영상: 제네시스 공식 유튜브 「G70 | Driving | Genesis」 https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 제네시스 G70 마그마 후속 거론": {
+   "name": "[EN] 🎬 릴스 · 제네시스 G70 마그마 후속 거론",
+   "job": "EN_1201_3단_제네시스G70",
+   "kind": "reel",
+   "caption": "Genesis sees a G70 successor as a good fit for its Magma lineup.\n\n· Ash Cosson, head of product planning at Genesis, spoke about G70 sales and a possible next-generation model at the 2026 LA Auto Show\n· Cosson said a next-generation G70 is not confirmed, but that a successor would suit the Magma lineup\n· He named alignment with next-generation infotainment and electrical/electronic architecture strategy as a key consideration\n· In the US, the G70 ranks third in brand sales after the GV70 and GV80, and has competed with the BMW 3 Series\n· The US-market 2027 G70 drops the 3.3-liter V6 twin-turbo, leaving only a 2.5-liter four-cylinder gasoline turbo with 300 hp and 43.0 kg·m of torque\n· Infiniti ended the Q50 after the 2024 model year, and Buick and Lincoln currently sell no sedans in the US. Genesis has not yet made development or launch plans for the next G70 official\n\n———\n\nSource: GP Korea\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Genesis #G70 #Magma #LAAutoShow\n",
+   "comment": "Video: 제네시스 on YouTube, “G70 | Driving | Genesis” https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
   }
  }
 }
