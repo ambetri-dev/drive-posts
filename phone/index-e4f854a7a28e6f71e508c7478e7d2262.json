@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T11:11:15.266485+09:00",
- "count": 4,
+ "updated_at": "2026-12-01T11:19:00.403680+09:00",
+ "count": 5,
  "items": [
   {
    "name": "🎬 릴스 · 현대차 머큐리 콘셉트 세계 최초 공개",
@@ -39,6 +39,15 @@
    "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
    "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
+  },
+  {
+   "name": "🎬 릴스 · 제네시스 G70 마그마 후속 거론",
+   "job": "1201_3단_제네시스G70",
+   "kind": "reel",
+   "caption": "G70 후속 모델이 마그마 라인업에 적합하다는 제네시스 측 견해가 나왔습니다.\n\n· 애쉬 코슨 제네시스 상품기획 총괄은 2026 LA오토쇼에서 G70 판매 성과와 차세대 모델 가능성을 언급했습니다\n· 애쉬 코슨 총괄은 차세대 G70 출시가 확정된 것은 아니며, 후속 모델이 마그마 라인업에 적합할 것이라는 견해를 밝혔습니다\n· 차세대 인포테인먼트와 전기·전자 아키텍처 전략과의 연계성도 주요 고려 사항으로 꼽았습니다\n· G70은 미국 시장에서 GV70, GV80에 이어 브랜드 내 판매량 3위를 기록하고 있으며, BMW 3시리즈와 경쟁해 왔습니다\n· 미국 시장용 2027년형 G70에서는 3.3리터 V6 트윈터보 엔진이 빠지고, 최고출력 300마력·최대토크 43.0kg·m의 2.5리터 4기통 가솔린 터보 엔진만 운영될 예정입니다\n· 인피니티는 2024년형을 끝으로 Q50을 단종했고, 뷰익과 링컨은 현재 미국에서 세단을 판매하지 않습니다. 제네시스는 차세대 G70 개발·출시 계획을 아직 공식화하지 않았습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #BMW #제네시스 #G70 #마그마\n",
+   "comment": "영상: 제네시스 공식 유튜브 「G70 | Driving | Genesis」 https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
   }
  ],
  "by_name": {
@@ -79,6 +88,15 @@
    "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
    "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1130_3%EB%8B%A8_%EB%AF%B8%EC%9D%98%ED%9A%8C%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B0%A8%EB%9F%89%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg"
+  },
+  "🎬 릴스 · 제네시스 G70 마그마 후속 거론": {
+   "name": "🎬 릴스 · 제네시스 G70 마그마 후속 거론",
+   "job": "1201_3단_제네시스G70",
+   "kind": "reel",
+   "caption": "G70 후속 모델이 마그마 라인업에 적합하다는 제네시스 측 견해가 나왔습니다.\n\n· 애쉬 코슨 제네시스 상품기획 총괄은 2026 LA오토쇼에서 G70 판매 성과와 차세대 모델 가능성을 언급했습니다\n· 애쉬 코슨 총괄은 차세대 G70 출시가 확정된 것은 아니며, 후속 모델이 마그마 라인업에 적합할 것이라는 견해를 밝혔습니다\n· 차세대 인포테인먼트와 전기·전자 아키텍처 전략과의 연계성도 주요 고려 사항으로 꼽았습니다\n· G70은 미국 시장에서 GV70, GV80에 이어 브랜드 내 판매량 3위를 기록하고 있으며, BMW 3시리즈와 경쟁해 왔습니다\n· 미국 시장용 2027년형 G70에서는 3.3리터 V6 트윈터보 엔진이 빠지고, 최고출력 300마력·최대토크 43.0kg·m의 2.5리터 4기통 가솔린 터보 엔진만 운영될 예정입니다\n· 인피니티는 2024년형을 끝으로 Q50을 단종했고, 뷰익과 링컨은 현재 미국에서 세단을 판매하지 않습니다. 제네시스는 차세대 G70 개발·출시 계획을 아직 공식화하지 않았습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #BMW #제네시스 #G70 #마그마\n",
+   "comment": "영상: 제네시스 공식 유튜브 「G70 | Driving | Genesis」 https://www.youtube.com/watch?v=dq6TgcQL5QM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1201_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4G70/cover.jpg"
   }
  }
 }
