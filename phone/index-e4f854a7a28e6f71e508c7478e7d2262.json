@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T11:04:43.568360+09:00",
- "count": 6,
+ "updated_at": "2026-12-03T13:38:36.770701+09:00",
+ "count": 7,
  "items": [
   {
    "name": "🎬 릴스 · 제네시스 GV90 코치 도어 확장 시사",
@@ -55,6 +55,15 @@
    "comment": "Video: 기아 on YouTube, “The new Sportage┃Design Film” https://www.youtube.com/watch?v=jD3plDGjPTI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B8%B0%EC%95%84/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B8%B0%EC%95%84/cover.jpg"
+  },
+  {
+   "name": "🎬 릴스 · 현대·기아 등 5개사 94,584대 리콜",
+   "job": "1203_2단_국토교통부리콜현대기아등5개",
+   "kind": "reel",
+   "caption": "포터2 일렉트릭과 봉고3 EV 등 5개사 18개 차종 94,584대가 리콜됩니다.\n\n· 현대 포터2 일렉트릭(30,906대)과 기아 봉고3 EV(21,822대)는 전동식조향장치(MDPS)에 물이 들어가는 것을 막는 구조가 미흡\n· 케이지모빌리티 3개 차종(무쏘 등) 10,433대는 휠을 고정하는 너트의 체결력이 부족해 주행 중 너트가 풀려 휠이 빠질 가능성, 12월 4일부터 시정조치 예정\n· 에프엘오토코리아 4개 차종(익스플로러 등) 2,522대는 저압 연료 펌프 결함으로 엔진 경고등이 켜지고 주행 중 시동이 꺼질 가능성\n· 폭스바겐 9개 차종(티구안 2.0 TDI 등) 28,901대는 조향기어를 오른쪽에서 고정하는 볼트 결함으로 조향 기능을 잃을 가능성, 11월 20일부터 시정조치 진행 중\n· 리콜 대상 여부는 자동차리콜센터(www.car.go.kr, 모바일 m.car.go.kr)에서 확인할 수 있고, 문의처는 080-357-2500입니다.\n\n———\n\n출처: 국토교통부\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#차량관리 #자동차관리팁 #현대차 #기아 #포터2일렉트릭\n",
+   "comment": "영상: 기아 공식 유튜브 「기아 | The Kia PV7 | 디자인 필름」 https://www.youtube.com/watch?v=8n45wZ_REyE\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/cover.jpg"
   }
  ],
  "by_name": {
@@ -111,6 +120,15 @@
    "comment": "Video: 기아 on YouTube, “The new Sportage┃Design Film” https://www.youtube.com/watch?v=jD3plDGjPTI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B8%B0%EC%95%84/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B8%B0%EC%95%84/cover.jpg"
+  },
+  "🎬 릴스 · 현대·기아 등 5개사 94,584대 리콜": {
+   "name": "🎬 릴스 · 현대·기아 등 5개사 94,584대 리콜",
+   "job": "1203_2단_국토교통부리콜현대기아등5개",
+   "kind": "reel",
+   "caption": "포터2 일렉트릭과 봉고3 EV 등 5개사 18개 차종 94,584대가 리콜됩니다.\n\n· 현대 포터2 일렉트릭(30,906대)과 기아 봉고3 EV(21,822대)는 전동식조향장치(MDPS)에 물이 들어가는 것을 막는 구조가 미흡\n· 케이지모빌리티 3개 차종(무쏘 등) 10,433대는 휠을 고정하는 너트의 체결력이 부족해 주행 중 너트가 풀려 휠이 빠질 가능성, 12월 4일부터 시정조치 예정\n· 에프엘오토코리아 4개 차종(익스플로러 등) 2,522대는 저압 연료 펌프 결함으로 엔진 경고등이 켜지고 주행 중 시동이 꺼질 가능성\n· 폭스바겐 9개 차종(티구안 2.0 TDI 등) 28,901대는 조향기어를 오른쪽에서 고정하는 볼트 결함으로 조향 기능을 잃을 가능성, 11월 20일부터 시정조치 진행 중\n· 리콜 대상 여부는 자동차리콜센터(www.car.go.kr, 모바일 m.car.go.kr)에서 확인할 수 있고, 문의처는 080-357-2500입니다.\n\n———\n\n출처: 국토교통부\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#차량관리 #자동차관리팁 #현대차 #기아 #포터2일렉트릭\n",
+   "comment": "영상: 기아 공식 유튜브 「기아 | The Kia PV7 | 디자인 필름」 https://www.youtube.com/watch?v=8n45wZ_REyE\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/cover.jpg"
   }
  }
 }
