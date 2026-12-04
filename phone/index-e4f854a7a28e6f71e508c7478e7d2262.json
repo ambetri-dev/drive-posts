@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T13:38:55.212449+09:00",
- "count": 2,
+ "updated_at": "2026-12-04T16:35:40.482241+09:00",
+ "count": 3,
  "items": [
   {
    "name": "🎬 릴스 · 현대·기아 등 5개사 94,584대 리콜",
@@ -19,6 +19,15 @@
    "comment": "Video: 기아 on YouTube, “기아 | The Kia PV7 | 디자인 필름” https://www.youtube.com/watch?v=8n45wZ_REyE\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/cover.jpg"
+  },
+  {
+   "name": "🎬 릴스 · 테슬라, HW3 고객 FSD 이관 검토",
+   "job": "1204_3단_테슬라",
+   "kind": "reel",
+   "caption": "테슬라 일론 머스크 CEO가 HW3 소유주 FSD 이관·신차 할인 혜택에 '그렇다'고 답했습니다.\n\n· 발언은 3일(현지시간) 미국 텍사스 2026년 연례 주주총회에서 나왔습니다\n· 구체적 할인 금액·적용 시점·대상 기준은 공개되지 않았고, 공식 보상 프로그램도 아직 발표되지 않았습니다\n· 일론 머스크 CEO는 4월 실적 발표에서 HW3 메모리 대역폭이 HW4의 8분의 1이라 무감독 FSD가 불가하다고 인정했습니다\n· 테슬라는 2016년 10월부터 생산 차량에 완전자율주행 하드웨어를 탑재했다고 주장해 왔습니다\n· 2023년 처음 도입한 FSD 이관 프로그램은 가장 최근 3월에 종료됐습니다\n· 현재 FSD 버전 15도 운전자 감시가 필요한 감독형이며, 아쇼크 엘루스와미 AI 부문 부사장은 2027년 2분기부터 일부 고객 차량의 무감독 로보택시 투입을 예상했습니다\n\n———\n\n출처: 디지털투데이\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #테슬라 #FSD #자율주행 #로보택시\n",
+   "comment": "영상: 테슬라 공식 유튜브 「Why Drivers Love FSD | Tesla」 https://www.youtube.com/watch?v=eCrU0EdIiO4\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1204_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1204_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC/cover.jpg"
   }
  ],
  "by_name": {
@@ -39,6 +48,15 @@
    "comment": "Video: 기아 on YouTube, “기아 | The Kia PV7 | 디자인 필름” https://www.youtube.com/watch?v=8n45wZ_REyE\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1203_2%EB%8B%A8_%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A6%AC%EC%BD%9C%ED%98%84%EB%8C%80%EA%B8%B0%EC%95%84%EB%93%B15%EA%B0%9C/cover.jpg"
+  },
+  "🎬 릴스 · 테슬라, HW3 고객 FSD 이관 검토": {
+   "name": "🎬 릴스 · 테슬라, HW3 고객 FSD 이관 검토",
+   "job": "1204_3단_테슬라",
+   "kind": "reel",
+   "caption": "테슬라 일론 머스크 CEO가 HW3 소유주 FSD 이관·신차 할인 혜택에 '그렇다'고 답했습니다.\n\n· 발언은 3일(현지시간) 미국 텍사스 2026년 연례 주주총회에서 나왔습니다\n· 구체적 할인 금액·적용 시점·대상 기준은 공개되지 않았고, 공식 보상 프로그램도 아직 발표되지 않았습니다\n· 일론 머스크 CEO는 4월 실적 발표에서 HW3 메모리 대역폭이 HW4의 8분의 1이라 무감독 FSD가 불가하다고 인정했습니다\n· 테슬라는 2016년 10월부터 생산 차량에 완전자율주행 하드웨어를 탑재했다고 주장해 왔습니다\n· 2023년 처음 도입한 FSD 이관 프로그램은 가장 최근 3월에 종료됐습니다\n· 현재 FSD 버전 15도 운전자 감시가 필요한 감독형이며, 아쇼크 엘루스와미 AI 부문 부사장은 2027년 2분기부터 일부 고객 차량의 무감독 로보택시 투입을 예상했습니다\n\n———\n\n출처: 디지털투데이\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #테슬라 #FSD #자율주행 #로보택시\n",
+   "comment": "영상: 테슬라 공식 유튜브 「Why Drivers Love FSD | Tesla」 https://www.youtube.com/watch?v=eCrU0EdIiO4\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1204_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1204_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC/cover.jpg"
   }
  }
 }
