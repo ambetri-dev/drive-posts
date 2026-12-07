@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-07T11:07:08.081344+09:00",
- "count": 1,
+ "count": 2,
  "items": [
   {
    "name": "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
@@ -10,6 +10,15 @@
    "comment": "영상: 현대 공식 유튜브 「IONIQ 5 Drive Modes | Hyundai」 https://www.youtube.com/watch?v=wfitZ63D_JI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
+   "job": "EN_1207_3단_현대차아이오닉5",
+   "kind": "reel",
+   "caption": "Hyundai IONIQ 5 posted the biggest EV price cut in the US after the tax credit ended.\n\n· Price down $7,350 in one year, the largest cut among the 51 models surveyed\n· The 2025 SE RWD Standard Range was $42,600 in September 2025; the 2027 model year starts at $35,250, a cut of about 17.3%\n· The 2027 IONIQ 5 SE has an EPA-rated range of 245 miles\n· Genesis GV60 RWD base model: from $52,525 to $46,250, down $6,275 (11.9%)\n· Kia EV6 Light RWD Standard Range: from $42,900 to $37,900, down $5,000 (about 11.7%)\n· Based on Recurrent's December 2026 report, covering 51 models sold in September 2025 and still on sale in November 2026; US EV sales in Q3 this year were about 263,000 units, up 6.1% from the previous quarter (Cox Automotive)\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #Kia #Genesis #Recurrent\n",
+   "comment": "Video: 현대 on YouTube, “IONIQ 5 Drive Modes | Hyundai” https://www.youtube.com/watch?v=wfitZ63D_JI\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
   }
  ],
  "by_name": {
@@ -21,6 +30,15 @@
    "comment": "영상: 현대 공식 유튜브 「IONIQ 5 Drive Modes | Hyundai」 https://www.youtube.com/watch?v=wfitZ63D_JI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하": {
+   "name": "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
+   "job": "EN_1207_3단_현대차아이오닉5",
+   "kind": "reel",
+   "caption": "Hyundai IONIQ 5 posted the biggest EV price cut in the US after the tax credit ended.\n\n· Price down $7,350 in one year, the largest cut among the 51 models surveyed\n· The 2025 SE RWD Standard Range was $42,600 in September 2025; the 2027 model year starts at $35,250, a cut of about 17.3%\n· The 2027 IONIQ 5 SE has an EPA-rated range of 245 miles\n· Genesis GV60 RWD base model: from $52,525 to $46,250, down $6,275 (11.9%)\n· Kia EV6 Light RWD Standard Range: from $42,900 to $37,900, down $5,000 (about 11.7%)\n· Based on Recurrent's December 2026 report, covering 51 models sold in September 2025 and still on sale in November 2026; US EV sales in Q3 this year were about 263,000 units, up 6.1% from the previous quarter (Cox Automotive)\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #Kia #Genesis #Recurrent\n",
+   "comment": "Video: 현대 on YouTube, “IONIQ 5 Drive Modes | Hyundai” https://www.youtube.com/watch?v=wfitZ63D_JI\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
   }
  }
 }
