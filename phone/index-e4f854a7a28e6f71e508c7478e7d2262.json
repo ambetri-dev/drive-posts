@@ -1,16 +1,7 @@
 {
- "updated_at": "2026-12-07T11:07:08.081344+09:00",
+ "updated_at": "2026-12-07T13:14:52.886184+09:00",
  "count": 2,
  "items": [
-  {
-   "name": "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
-   "job": "1207_3단_현대차아이오닉5",
-   "kind": "reel",
-   "caption": "아이오닉5가 미국 세액공제 종료 후 가격 인하폭이 가장 큰 전기차로 집계됐습니다.\n\n· 1년 사이 가격 7,350달러 인하로 조사 대상 51개 차종 중 최대 인하폭 기록\n· 2025년형 SE 후륜 스탠더드 레인지는 2025년 9월 4만 2,600달러, 2027년형 시작 가격은 3만 5,250달러로 약 17.3% 인하\n· 2027년형 아이오닉5 SE의 EPA 기준 주행가능거리는 245마일\n· 제네시스 GV60 후륜 기본 모델은 5만 2,525달러에서 4만 6,250달러로 6,275달러 인하(인하율 11.9%)\n· 기아 EV6 라이트 후륜 스탠더드 레인지는 4만 2,900달러에서 3만 7,900달러로 5,000달러 인하(인하율 약 11.7%)\n· 리레브 2026년 12월 보고서로, 2025년 9월 판매되고 2026년 11월에도 판매 중인 51개 차종 대상이며 올해 3분기 미국 전기차 판매는 약 26만 3,000대로 전분기 대비 6.1% 증가(콕스 오토모티브)\n\n———\n\n출처: 디지털투데이\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #아이오닉5 #전기차 #GV60\n",
-   "comment": "영상: 현대 공식 유튜브 「IONIQ 5 Drive Modes | Hyundai」 https://www.youtube.com/watch?v=wfitZ63D_JI\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
-  },
   {
    "name": "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
    "job": "EN_1207_3단_현대차아이오닉5",
@@ -19,10 +10,8 @@
    "comment": "Video: 현대 on YouTube, “IONIQ 5 Drive Modes | Hyundai” https://www.youtube.com/watch?v=wfitZ63D_JI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
-  }
- ],
- "by_name": {
-  "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하": {
+  },
+  {
    "name": "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
    "job": "1207_3단_현대차아이오닉5",
    "kind": "reel",
@@ -30,7 +19,9 @@
    "comment": "영상: 현대 공식 유튜브 「IONIQ 5 Drive Modes | Hyundai」 https://www.youtube.com/watch?v=wfitZ63D_JI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
-  },
+  }
+ ],
+ "by_name": {
   "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하": {
    "name": "[EN] 🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
    "job": "EN_1207_3단_현대차아이오닉5",
@@ -39,6 +30,15 @@
    "comment": "Video: 현대 on YouTube, “IONIQ 5 Drive Modes | Hyundai” https://www.youtube.com/watch?v=wfitZ63D_JI\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
+  },
+  "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하": {
+   "name": "🎬 릴스 · 현대차 아이오닉5 美 최대 가격 인하",
+   "job": "1207_3단_현대차아이오닉5",
+   "kind": "reel",
+   "caption": "아이오닉5가 미국 세액공제 종료 후 가격 인하폭이 가장 큰 전기차로 집계됐습니다.\n\n· 1년 사이 가격 7,350달러 인하로 조사 대상 51개 차종 중 최대 인하폭 기록\n· 2025년형 SE 후륜 스탠더드 레인지는 2025년 9월 4만 2,600달러, 2027년형 시작 가격은 3만 5,250달러로 약 17.3% 인하\n· 2027년형 아이오닉5 SE의 EPA 기준 주행가능거리는 245마일\n· 제네시스 GV60 후륜 기본 모델은 5만 2,525달러에서 4만 6,250달러로 6,275달러 인하(인하율 11.9%)\n· 기아 EV6 라이트 후륜 스탠더드 레인지는 4만 2,900달러에서 3만 7,900달러로 5,000달러 인하(인하율 약 11.7%)\n· 리레브 2026년 12월 보고서로, 2025년 9월 판매되고 2026년 11월에도 판매 중인 51개 차종 대상이며 올해 3분기 미국 전기차 판매는 약 26만 3,000대로 전분기 대비 6.1% 증가(콕스 오토모티브)\n\n———\n\n출처: 디지털투데이\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #아이오닉5 #전기차 #GV60\n",
+   "comment": "영상: 현대 공식 유튜브 「IONIQ 5 Drive Modes | Hyundai」 https://www.youtube.com/watch?v=wfitZ63D_JI\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1207_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%895/cover.jpg"
   }
  }
 }
