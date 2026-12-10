@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-10T11:04:09.925426+09:00",
- "count": 3,
+ "count": 4,
  "items": [
   {
    "name": "🎬 릴스 · 제네시스, 2027 WEC 하이퍼카 출전",
@@ -28,6 +28,15 @@
    "comment": "영상: 제네시스 공식 유튜브 「G90 | 17-Mile Drive Coastal Cruise | Genesis」 https://www.youtube.com/watch?v=6tEKl_rONME\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개",
+   "job": "EN_1210_3단_제네시스더뉴G90",
+   "kind": "reel",
+   "caption": "Genesis revealed the design of The New G90, a facelift of its flagship sedan.\n\n· Unveiled on the 10th, it is the first facelift in about 5 years\n· The large crest grille is gone, replaced by Wing Face MLA headlamps stretching across the front\n· V-shaped slots now sit where the grille used to be\n· Overall length is 70mm longer than the previous model, with newly designed 22-inch wheels\n· The long-wheelbase model has a wheelbase 190mm longer than the standard sedan\n· Inside: an infotainment display that stows and deploys, a '3-Circle Display' in place of the digital cluster, buttons made of real glass and aluminum, and indirect ambient glow lighting\n· At the rear, new lamps highlight Genesis' signature two-line design\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Genesis #G90 #cars #automotive\n",
+   "comment": "Video: 제네시스 on YouTube, “G90 | 17-Mile Drive Coastal Cruise | Genesis” https://www.youtube.com/watch?v=6tEKl_rONME\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/cover.jpg"
   }
  ],
  "by_name": {
@@ -57,6 +66,15 @@
    "comment": "영상: 제네시스 공식 유튜브 「G90 | 17-Mile Drive Coastal Cruise | Genesis」 https://www.youtube.com/watch?v=6tEKl_rONME\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개": {
+   "name": "[EN] 🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개",
+   "job": "EN_1210_3단_제네시스더뉴G90",
+   "kind": "reel",
+   "caption": "Genesis revealed the design of The New G90, a facelift of its flagship sedan.\n\n· Unveiled on the 10th, it is the first facelift in about 5 years\n· The large crest grille is gone, replaced by Wing Face MLA headlamps stretching across the front\n· V-shaped slots now sit where the grille used to be\n· Overall length is 70mm longer than the previous model, with newly designed 22-inch wheels\n· The long-wheelbase model has a wheelbase 190mm longer than the standard sedan\n· Inside: an infotainment display that stows and deploys, a '3-Circle Display' in place of the digital cluster, buttons made of real glass and aluminum, and indirect ambient glow lighting\n· At the rear, new lamps highlight Genesis' signature two-line design\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Genesis #G90 #cars #automotive\n",
+   "comment": "Video: 제네시스 on YouTube, “G90 | 17-Mile Drive Coastal Cruise | Genesis” https://www.youtube.com/watch?v=6tEKl_rONME\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%EB%8D%94%EB%89%B4G90/cover.jpg"
   }
  }
 }
