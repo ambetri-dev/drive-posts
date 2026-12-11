@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-11T16:16:46.203677+09:00",
- "count": 7,
+ "count": 8,
  "items": [
   {
    "name": "🖼 카드 · 미국 하원, 중국 연계차 금지",
@@ -74,6 +74,15 @@
    "comment": "영상: BMW 공식 유튜브 「[BMW] 40 YEARS OF BMW M3.」 https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · BMW 전기 M3 모터 양산 시작",
+   "job": "EN_1211_3단_BMW순수전기M3",
+   "kind": "reel",
+   "caption": "BMW has started production of the high-performance drive system for the electric M3.\n\n· BMW began mass production of its 'Gen6 Sport' high-performance electric drive system at its Steyr plant in Austria.\n· The fully electric M3, codenamed 'ZA0', uses a quad-motor system that drives each of its four wheels independently.\n· It delivers all-wheel drive based on M eDrive, and the driver can decouple the front drivetrain to choose rear-wheel drive.\n· The electric motors and integrated inverters come from Steyr, the high-voltage batteries will come from BMW's new battery plant in Irlbach-Strasskirchen, Germany, and final assembly takes place in Munich.\n· The Steyr plant will build the Gen6 drive system for the BMW i3 and the drive system for high-performance models on the same production line.\n· Detailed specs, pricing and launch dates for each market have not been announced yet.\n\n———\n\nSource: GP Korea\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #BMW #M3 #Steyr #Munich\n",
+   "comment": "Video: BMW on YouTube, “[BMW] 40 YEARS OF BMW M3.” https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
   }
  ],
  "by_name": {
@@ -149,6 +158,15 @@
    "comment": "영상: BMW 공식 유튜브 「[BMW] 40 YEARS OF BMW M3.」 https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · BMW 전기 M3 모터 양산 시작": {
+   "name": "[EN] 🎬 릴스 · BMW 전기 M3 모터 양산 시작",
+   "job": "EN_1211_3단_BMW순수전기M3",
+   "kind": "reel",
+   "caption": "BMW has started production of the high-performance drive system for the electric M3.\n\n· BMW began mass production of its 'Gen6 Sport' high-performance electric drive system at its Steyr plant in Austria.\n· The fully electric M3, codenamed 'ZA0', uses a quad-motor system that drives each of its four wheels independently.\n· It delivers all-wheel drive based on M eDrive, and the driver can decouple the front drivetrain to choose rear-wheel drive.\n· The electric motors and integrated inverters come from Steyr, the high-voltage batteries will come from BMW's new battery plant in Irlbach-Strasskirchen, Germany, and final assembly takes place in Munich.\n· The Steyr plant will build the Gen6 drive system for the BMW i3 and the drive system for high-performance models on the same production line.\n· Detailed specs, pricing and launch dates for each market have not been announced yet.\n\n———\n\nSource: GP Korea\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #BMW #M3 #Steyr #Munich\n",
+   "comment": "Video: BMW on YouTube, “[BMW] 40 YEARS OF BMW M3.” https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
   }
  }
 }
