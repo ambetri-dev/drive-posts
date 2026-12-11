@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T16:14:31.290858+09:00",
- "count": 6,
+ "updated_at": "2026-12-11T16:16:46.203677+09:00",
+ "count": 7,
  "items": [
   {
    "name": "🖼 카드 · 미국 하원, 중국 연계차 금지",
@@ -65,6 +65,15 @@
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_04.jpg",
    "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_05.jpg",
    "card_06": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_06.jpg"
+  },
+  {
+   "name": "🎬 릴스 · BMW 전기 M3 모터 양산 시작",
+   "job": "1211_3단_BMW순수전기M3",
+   "kind": "reel",
+   "caption": "순수 전기 M3에 들어갈 BMW 고성능 전기 구동 시스템 양산이 시작됐습니다.\n\n· BMW가 오스트리아 슈타이어 공장에서 고성능 전기 구동 시스템 '6세대 스포츠(Gen6 Sport)' 양산을 시작했습니다.\n· 코드명 'ZA0'인 순수 전기 M3는 바퀴 4개를 각각 독립 구동하는 쿼드모터 시스템을 적용합니다.\n· M eDrive를 기반으로 사륜구동을 구현하며, 전륜 구동계를 분리해 후륜구동 방식도 선택할 수 있게 설계됐습니다.\n· 전기모터와 통합형 인버터는 슈타이어 공장, 고전압 배터리는 독일 이를바흐-슈트라스키르헨 신규 배터리 공장에서 공급될 예정이며, 최종 조립은 독일 뮌헨 공장에서 이뤄집니다.\n· 슈타이어 공장은 BMW i3용 6세대 전기 구동 시스템과 고성능 모델용 구동 시스템을 같은 생산라인에서 생산할 예정입니다.\n· 구체적 제원, 판매 가격, 시장별 출시 일정은 아직 공개되지 않았습니다.\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #BMW #M3 #쿼드모터 #슈타이어\n",
+   "comment": "영상: BMW 공식 유튜브 「[BMW] 40 YEARS OF BMW M3.」 https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
   }
  ],
  "by_name": {
@@ -131,6 +140,15 @@
    "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_04.jpg",
    "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_05.jpg",
    "card_06": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1211_3%EB%8B%A8_%EB%A9%94%EB%A5%B4%EC%84%B8%EB%8D%B0%EC%8A%A4%EB%B2%A4%EC%B8%A0/card_06.jpg"
+  },
+  "🎬 릴스 · BMW 전기 M3 모터 양산 시작": {
+   "name": "🎬 릴스 · BMW 전기 M3 모터 양산 시작",
+   "job": "1211_3단_BMW순수전기M3",
+   "kind": "reel",
+   "caption": "순수 전기 M3에 들어갈 BMW 고성능 전기 구동 시스템 양산이 시작됐습니다.\n\n· BMW가 오스트리아 슈타이어 공장에서 고성능 전기 구동 시스템 '6세대 스포츠(Gen6 Sport)' 양산을 시작했습니다.\n· 코드명 'ZA0'인 순수 전기 M3는 바퀴 4개를 각각 독립 구동하는 쿼드모터 시스템을 적용합니다.\n· M eDrive를 기반으로 사륜구동을 구현하며, 전륜 구동계를 분리해 후륜구동 방식도 선택할 수 있게 설계됐습니다.\n· 전기모터와 통합형 인버터는 슈타이어 공장, 고전압 배터리는 독일 이를바흐-슈트라스키르헨 신규 배터리 공장에서 공급될 예정이며, 최종 조립은 독일 뮌헨 공장에서 이뤄집니다.\n· 슈타이어 공장은 BMW i3용 6세대 전기 구동 시스템과 고성능 모델용 구동 시스템을 같은 생산라인에서 생산할 예정입니다.\n· 구체적 제원, 판매 가격, 시장별 출시 일정은 아직 공개되지 않았습니다.\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #BMW #M3 #쿼드모터 #슈타이어\n",
+   "comment": "영상: BMW 공식 유튜브 「[BMW] 40 YEARS OF BMW M3.」 https://www.youtube.com/watch?v=nF3vCrtqNbc\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1211_3%EB%8B%A8_BMW%EC%88%9C%EC%88%98%EC%A0%84%EA%B8%B0M3/cover.jpg"
   }
  }
 }
