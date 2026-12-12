@@ -1,18 +1,7 @@
 {
  "updated_at": "2026-12-11T16:16:46.203677+09:00",
- "count": 7,
+ "count": 6,
  "items": [
-  {
-   "name": "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지",
-   "job": "EN_1210_3단_미국하원커넥티드카보안법",
-   "kind": "card",
-   "caption": "Connected Vehicle Security Act passed the US House with no opposition.\n\n· The House passed the bill with no opposition on the 9th, local time\n· It bans China-linked vehicles and connected technology from entering the US until at least 2042\n· Chinese companies will also be blocked from building factories in the US to produce and sell cars\n· It covers vehicles and connected software, hardware and wireless communication parts linked to four countries: China, Russia, Iran and North Korea\n· The US Commerce Department can extend the ban if needed, and coverage is adjusted for existing firms with a history of US production and sales\n· The bill's backers are pushing for fast Senate approval, aiming for it to take effect on January 1 next year\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #China #Senate #cars #automotive\n",
-   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
-   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
-   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
-   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg",
-   "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_05.jpg"
-  },
   {
    "name": "🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개",
    "job": "1210_3단_제네시스더뉴G90",
@@ -75,17 +64,6 @@
   }
  ],
  "by_name": {
-  "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지": {
-   "name": "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지",
-   "job": "EN_1210_3단_미국하원커넥티드카보안법",
-   "kind": "card",
-   "caption": "Connected Vehicle Security Act passed the US House with no opposition.\n\n· The House passed the bill with no opposition on the 9th, local time\n· It bans China-linked vehicles and connected technology from entering the US until at least 2042\n· Chinese companies will also be blocked from building factories in the US to produce and sell cars\n· It covers vehicles and connected software, hardware and wireless communication parts linked to four countries: China, Russia, Iran and North Korea\n· The US Commerce Department can extend the ban if needed, and coverage is adjusted for existing firms with a history of US production and sales\n· The bill's backers are pushing for fast Senate approval, aiming for it to take effect on January 1 next year\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #China #Senate #cars #automotive\n",
-   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
-   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
-   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
-   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg",
-   "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_05.jpg"
-  },
   "🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개": {
    "name": "🎬 릴스 · 제네시스 더 뉴 G90 디자인 최초 공개",
    "job": "1210_3단_제네시스더뉴G90",
