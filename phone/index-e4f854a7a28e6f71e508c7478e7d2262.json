@@ -1,18 +1,7 @@
 {
  "updated_at": "2026-12-11T16:16:46.203677+09:00",
- "count": 8,
+ "count": 7,
  "items": [
-  {
-   "name": "🖼 카드 · 미국 하원, 중국 연계차 금지",
-   "job": "1210_3단_미국하원커넥티드카보안법",
-   "kind": "card",
-   "caption": "커넥티드카 보안법이 미국 하원을 반대 없이 통과했습니다.\n\n· 현지시간 9일 하원에서 반대 없이 가결됐습니다\n· 중국 연계 차량과 커넥티드 기술의 미국 진입을 최소 2042년까지 금지합니다\n· 중국 업체가 미국에 공장을 세워 생산·판매하는 길도 막힙니다\n· 중국·러시아·이란·북한 등 4개국 연계 차량과 커넥티드 소프트웨어·하드웨어·무선통신 부품이 대상입니다\n· 필요하면 미 상무부 판단으로 금지 기간을 연장할 수 있고, 미국 내 생산·판매 이력을 갖춘 기존 업체 등은 적용 대상에서 조정됩니다\n· 추진 의원들은 내년 1월 1일 시행을 목표로 상원 신속 처리를 노리고 있습니다\n\n———\n\n출처: 오토헤럴드\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #미국하원 #중국 #자동차 #모빌리티\n",
-   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
-   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
-   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
-   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg",
-   "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_05.jpg"
-  },
   {
    "name": "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지",
    "job": "EN_1210_3단_미국하원커넥티드카보안법",
@@ -86,17 +75,6 @@
   }
  ],
  "by_name": {
-  "🖼 카드 · 미국 하원, 중국 연계차 금지": {
-   "name": "🖼 카드 · 미국 하원, 중국 연계차 금지",
-   "job": "1210_3단_미국하원커넥티드카보안법",
-   "kind": "card",
-   "caption": "커넥티드카 보안법이 미국 하원을 반대 없이 통과했습니다.\n\n· 현지시간 9일 하원에서 반대 없이 가결됐습니다\n· 중국 연계 차량과 커넥티드 기술의 미국 진입을 최소 2042년까지 금지합니다\n· 중국 업체가 미국에 공장을 세워 생산·판매하는 길도 막힙니다\n· 중국·러시아·이란·북한 등 4개국 연계 차량과 커넥티드 소프트웨어·하드웨어·무선통신 부품이 대상입니다\n· 필요하면 미 상무부 판단으로 금지 기간을 연장할 수 있고, 미국 내 생산·판매 이력을 갖춘 기존 업체 등은 적용 대상에서 조정됩니다\n· 추진 의원들은 내년 1월 1일 시행을 목표로 상원 신속 처리를 노리고 있습니다\n\n———\n\n출처: 오토헤럴드\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #미국하원 #중국 #자동차 #모빌리티\n",
-   "card_01": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_01.jpg",
-   "card_02": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_02.jpg",
-   "card_03": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_03.jpg",
-   "card_04": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_04.jpg",
-   "card_05": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1210_3%EB%8B%A8_%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90%EC%BB%A4%EB%84%A5%ED%8B%B0%EB%93%9C%EC%B9%B4%EB%B3%B4%EC%95%88%EB%B2%95/card_05.jpg"
-  },
   "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지": {
    "name": "[EN] 🖼 카드 · 미국 하원, 중국 연계차 금지",
    "job": "EN_1210_3단_미국하원커넥티드카보안법",
