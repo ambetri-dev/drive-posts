@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-18T11:01:44.367382+09:00",
- "count": 5,
+ "count": 6,
  "items": [
   {
    "name": "🎬 릴스 · GM 신임 사장에 테슬라 출신 앤더슨",
@@ -46,6 +46,15 @@
    "comment": "영상: 현대 공식 유튜브 「SANTA FE Drive Modes | Hyundai」 https://www.youtube.com/watch?v=UBSFCcQ1taM\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 현대차 더 뉴 싼타페 계약 시작",
+   "job": "EN_1218_3단_현대차더뉴싼타페",
+   "kind": "reel",
+   "caption": "Hyundai opened orders for the new Santa Fe on the 18th, from KRW 38.56 million.\n\n· Gasoline 2.5 Turbo: entry trim KRW 38.56 million, Black Ink KRW 48.59 million\n· 1.6 Turbo Hybrid: entry trim KRW 43.14 million, Black Ink KRW 52.89 million\n· Hybrid system output of 242 hp, combined efficiency of 15.6 km/ℓ (18-inch tires, 2WD)\n· It is the world's first to apply tailgate obstacle detection assist\n· The Santa Fe is on display at Hyundai Motorstudio Goyang until January 2027\n· Customers who take delivery by January 31, 2027 will get a limited-edition sheep hug belt marking 2027, the Year of the Sheep\n\n———\n\nSource: Autotimes\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #hybrid #cars #automotive\n",
+   "comment": "Video: 현대 on YouTube, “SANTA FE Drive Modes | Hyundai” https://www.youtube.com/watch?v=UBSFCcQ1taM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/cover.jpg"
   }
  ],
  "by_name": {
@@ -93,6 +102,15 @@
    "comment": "영상: 현대 공식 유튜브 「SANTA FE Drive Modes | Hyundai」 https://www.youtube.com/watch?v=UBSFCcQ1taM\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 현대차 더 뉴 싼타페 계약 시작": {
+   "name": "[EN] 🎬 릴스 · 현대차 더 뉴 싼타페 계약 시작",
+   "job": "EN_1218_3단_현대차더뉴싼타페",
+   "kind": "reel",
+   "caption": "Hyundai opened orders for the new Santa Fe on the 18th, from KRW 38.56 million.\n\n· Gasoline 2.5 Turbo: entry trim KRW 38.56 million, Black Ink KRW 48.59 million\n· 1.6 Turbo Hybrid: entry trim KRW 43.14 million, Black Ink KRW 52.89 million\n· Hybrid system output of 242 hp, combined efficiency of 15.6 km/ℓ (18-inch tires, 2WD)\n· It is the world's first to apply tailgate obstacle detection assist\n· The Santa Fe is on display at Hyundai Motorstudio Goyang until January 2027\n· Customers who take delivery by January 31, 2027 will get a limited-edition sheep hug belt marking 2027, the Year of the Sheep\n\n———\n\nSource: Autotimes\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #hybrid #cars #automotive\n",
+   "comment": "Video: 현대 on YouTube, “SANTA FE Drive Modes | Hyundai” https://www.youtube.com/watch?v=UBSFCcQ1taM\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1218_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8%EB%8D%94%EB%89%B4%EC%8B%BC%ED%83%80%ED%8E%98/cover.jpg"
   }
  }
 }
