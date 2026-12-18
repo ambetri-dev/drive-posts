@@ -1,16 +1,7 @@
 {
  "updated_at": "2026-12-18T11:24:48.395117+09:00",
- "count": 7,
+ "count": 6,
  "items": [
-  {
-   "name": "[EN] 🎬 릴스 · GM 신임 사장에 테슬라 출신 앤더슨",
-   "job": "EN_1216_3단_제너럴모터스GM",
-   "kind": "reel",
-   "caption": "GM names CPO Anderson, a former Tesla Autopilot director, as its new president.\n\n· The new roles take effect on January 11, 2027\n· On top of his current duties, Anderson will also oversee planning, design, quality, purchasing and supply chain\n· Anderson was Autopilot program director at Tesla and co-founded self-driving tech company Aurora. He joined GM in May 2025\n· Mark Reuss, president for about eight years, moves to vice chair and keeps manufacturing, global markets, sales, marketing, motorsports, defense, vehicle integration and safety\n· Both will report directly to Chair and CEO Mary Barra\n· GM has invested USD 100 billion in people, products and technology since 2020, and Barra called this a leadership change in response to an industry reshaping around software, self-driving, AI and batteries\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #GM #Tesla #Autopilot #Aurora\n",
-   "comment": "Video: 테슬라 on YouTube, “Designing the New Model Y Performance” https://www.youtube.com/watch?v=DYcNfFeRPIk\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1216_3%EB%8B%A8_%EC%A0%9C%EB%84%88%EB%9F%B4%EB%AA%A8%ED%84%B0%EC%8A%A4GM/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1216_3%EB%8B%A8_%EC%A0%9C%EB%84%88%EB%9F%B4%EB%AA%A8%ED%84%B0%EC%8A%A4GM/cover.jpg"
-  },
   {
    "name": "🎬 릴스 · 현대차·GM 신차 공동 개발 중단",
    "job": "1217_3단_현대자동차제너럴모터스GM",
@@ -67,15 +58,6 @@
   }
  ],
  "by_name": {
-  "[EN] 🎬 릴스 · GM 신임 사장에 테슬라 출신 앤더슨": {
-   "name": "[EN] 🎬 릴스 · GM 신임 사장에 테슬라 출신 앤더슨",
-   "job": "EN_1216_3단_제너럴모터스GM",
-   "kind": "reel",
-   "caption": "GM names CPO Anderson, a former Tesla Autopilot director, as its new president.\n\n· The new roles take effect on January 11, 2027\n· On top of his current duties, Anderson will also oversee planning, design, quality, purchasing and supply chain\n· Anderson was Autopilot program director at Tesla and co-founded self-driving tech company Aurora. He joined GM in May 2025\n· Mark Reuss, president for about eight years, moves to vice chair and keeps manufacturing, global markets, sales, marketing, motorsports, defense, vehicle integration and safety\n· Both will report directly to Chair and CEO Mary Barra\n· GM has invested USD 100 billion in people, products and technology since 2020, and Barra called this a leadership change in response to an industry reshaping around software, self-driving, AI and batteries\n\n———\n\nSource: Digital Today\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #GM #Tesla #Autopilot #Aurora\n",
-   "comment": "Video: 테슬라 on YouTube, “Designing the New Model Y Performance” https://www.youtube.com/watch?v=DYcNfFeRPIk\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1216_3%EB%8B%A8_%EC%A0%9C%EB%84%88%EB%9F%B4%EB%AA%A8%ED%84%B0%EC%8A%A4GM/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1216_3%EB%8B%A8_%EC%A0%9C%EB%84%88%EB%9F%B4%EB%AA%A8%ED%84%B0%EC%8A%A4GM/cover.jpg"
-  },
   "🎬 릴스 · 현대차·GM 신차 공동 개발 중단": {
    "name": "🎬 릴스 · 현대차·GM 신차 공동 개발 중단",
    "job": "1217_3단_현대자동차제너럴모터스GM",
