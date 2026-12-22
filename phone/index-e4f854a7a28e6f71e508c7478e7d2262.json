@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-22T11:02:02.082177+09:00",
- "count": 3,
+ "count": 4,
  "items": [
   {
    "name": "🎬 릴스 · 마세라티, 신형 V8 양산차에도 탑재",
@@ -28,6 +28,15 @@
    "comment": "영상: Hyundai N Worldwide 공식 유튜브 「Hyundai N I The new Elantra N – N Brand launch in China」 https://www.youtube.com/watch?v=KR10uHZTmf4\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 현대차 N 아카이브 화재 발생",
+   "job": "EN_1222_3단_현대차N아카이브",
+   "kind": "reel",
+   "caption": "Hyundai N Archive caught fire, and three cars were completely destroyed.\n\n· The fire broke out at Hyundai's N Archive, 376-13 Gocheon-dong, Uiwang, Gyeonggi Province.\n· Three cars burned completely, and some other vehicles were damaged by soot.\n· Four employees evacuated on their own, and no one was hurt.\n· Fire authorities are working to find the exact cause. Hyundai confirmed the site was the N Archive and said the cause is under investigation.\n· The N Archive covers about 1,322㎡ and can hold up to 100 cars, including WRC and TCR race cars, Rolling Labs, concept cars and N production cars.\n· It also hosted the N brand's 10th anniversary event last September.\n\n———\n\nSource: Autotimes\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #WRC #TCR #cars\n",
+   "comment": "Video: Hyundai N Worldwide on YouTube, “Hyundai N I The new Elantra N – N Brand launch in China” https://www.youtube.com/watch?v=KR10uHZTmf4\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
   }
  ],
  "by_name": {
@@ -57,6 +66,15 @@
    "comment": "영상: Hyundai N Worldwide 공식 유튜브 「Hyundai N I The new Elantra N – N Brand launch in China」 https://www.youtube.com/watch?v=KR10uHZTmf4\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 현대차 N 아카이브 화재 발생": {
+   "name": "[EN] 🎬 릴스 · 현대차 N 아카이브 화재 발생",
+   "job": "EN_1222_3단_현대차N아카이브",
+   "kind": "reel",
+   "caption": "Hyundai N Archive caught fire, and three cars were completely destroyed.\n\n· The fire broke out at Hyundai's N Archive, 376-13 Gocheon-dong, Uiwang, Gyeonggi Province.\n· Three cars burned completely, and some other vehicles were damaged by soot.\n· Four employees evacuated on their own, and no one was hurt.\n· Fire authorities are working to find the exact cause. Hyundai confirmed the site was the N Archive and said the cause is under investigation.\n· The N Archive covers about 1,322㎡ and can hold up to 100 cars, including WRC and TCR race cars, Rolling Labs, concept cars and N production cars.\n· It also hosted the N brand's 10th anniversary event last September.\n\n———\n\nSource: Autotimes\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Hyundai #WRC #TCR #cars\n",
+   "comment": "Video: Hyundai N Worldwide on YouTube, “Hyundai N I The new Elantra N – N Brand launch in China” https://www.youtube.com/watch?v=KR10uHZTmf4\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
   }
  }
 }
