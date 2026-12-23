@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T11:35:29.534344+09:00",
+ "updated_at": "2026-12-23T13:42:48.383424+09:00",
  "count": 4,
  "items": [
   {
@@ -21,15 +21,6 @@
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
   },
   {
-   "name": "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
-   "job": "1223_3단_현대자동차그룹",
-   "kind": "reel",
-   "caption": "현대차그룹이 개발자 콘퍼런스 '플레오스 27'을 서울 코엑스에서 개최할 예정입니다.\n\n· 2월 4일 서울 코엑스에서 열릴 예정입니다\n· SDV·자율주행·AI·로보틱스 개발 성과와 실제 차량·서비스 적용 사례를 공개합니다\n· 차량·서비스 데이터를 AI 학습에 활용하는 '데이터 플라이휠' 기반 개발 전략을 소개합니다\n· AVP본부와 포티투닷 개발자의 기술 발표는 5개 분야에 걸쳐 약 30개 세션으로 구성됩니다\n· 참가자가 AI 음성 비서 '글레오 AI'를 써서 차량용 앱을 직접 만들어 보는 실습도 준비됩니다\n· 참가 신청은 플레오스 공식 홈페이지에서 할 수 있고, 사전 신청자는 현대차·포티투닷 일대일 채용 상담을 받을 수 있습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #플레오스 #자율주행 #포티투닷\n",
-   "comment": "영상: 현대 공식 유튜브 「2026 PALISADE Hybrid | Performance & Engine Options」 https://www.youtube.com/watch?v=14kjlzIRZQU\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
-  },
-  {
    "name": "[EN] 🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
    "job": "EN_1223_3단_현대자동차그룹",
    "kind": "reel",
@@ -37,6 +28,15 @@
    "comment": "Video: 현대 on YouTube, “2026 PALISADE Hybrid | Performance & Engine Options” https://www.youtube.com/watch?v=14kjlzIRZQU\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
+  },
+  {
+   "name": "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
+   "job": "1223_3단_현대자동차그룹",
+   "kind": "reel",
+   "caption": "현대차그룹이 개발자 콘퍼런스 '플레오스 27'을 서울 코엑스에서 개최할 예정입니다.\n\n· 2월 4일 서울 코엑스에서 열릴 예정입니다\n· SDV·자율주행·AI·로보틱스 개발 성과와 실제 차량·서비스 적용 사례를 공개합니다\n· 차량·서비스 데이터를 AI 학습에 활용하는 '데이터 플라이휠' 기반 개발 전략을 소개합니다\n· AVP본부와 포티투닷 개발자의 기술 발표는 5개 분야에 걸쳐 약 30개 세션으로 구성됩니다\n· 참가자가 AI 음성 비서 '글레오 AI'를 써서 차량용 앱을 직접 만들어 보는 실습도 준비됩니다\n· 참가 신청은 플레오스 공식 홈페이지에서 할 수 있고, 사전 신청자는 현대차·포티투닷 일대일 채용 상담을 받을 수 있습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #플레오스 #자율주행 #포티투닷\n",
+   "comment": "영상: Pleos 공식 유튜브 「Sketch Film | Pleos 25」 https://www.youtube.com/watch?v=-uUT9Clkumw\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
   }
  ],
  "by_name": {
@@ -58,15 +58,6 @@
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1222_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%B0%A8N%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/cover.jpg"
   },
-  "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최": {
-   "name": "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
-   "job": "1223_3단_현대자동차그룹",
-   "kind": "reel",
-   "caption": "현대차그룹이 개발자 콘퍼런스 '플레오스 27'을 서울 코엑스에서 개최할 예정입니다.\n\n· 2월 4일 서울 코엑스에서 열릴 예정입니다\n· SDV·자율주행·AI·로보틱스 개발 성과와 실제 차량·서비스 적용 사례를 공개합니다\n· 차량·서비스 데이터를 AI 학습에 활용하는 '데이터 플라이휠' 기반 개발 전략을 소개합니다\n· AVP본부와 포티투닷 개발자의 기술 발표는 5개 분야에 걸쳐 약 30개 세션으로 구성됩니다\n· 참가자가 AI 음성 비서 '글레오 AI'를 써서 차량용 앱을 직접 만들어 보는 실습도 준비됩니다\n· 참가 신청은 플레오스 공식 홈페이지에서 할 수 있고, 사전 신청자는 현대차·포티투닷 일대일 채용 상담을 받을 수 있습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #플레오스 #자율주행 #포티투닷\n",
-   "comment": "영상: 현대 공식 유튜브 「2026 PALISADE Hybrid | Performance & Engine Options」 https://www.youtube.com/watch?v=14kjlzIRZQU\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
-  },
   "[EN] 🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최": {
    "name": "[EN] 🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
    "job": "EN_1223_3단_현대자동차그룹",
@@ -75,6 +66,15 @@
    "comment": "Video: 현대 on YouTube, “2026 PALISADE Hybrid | Performance & Engine Options” https://www.youtube.com/watch?v=14kjlzIRZQU\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
+  },
+  "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최": {
+   "name": "🎬 릴스 · 현대차그룹, 2월 '플레오스 27' 개최",
+   "job": "1223_3단_현대자동차그룹",
+   "kind": "reel",
+   "caption": "현대차그룹이 개발자 콘퍼런스 '플레오스 27'을 서울 코엑스에서 개최할 예정입니다.\n\n· 2월 4일 서울 코엑스에서 열릴 예정입니다\n· SDV·자율주행·AI·로보틱스 개발 성과와 실제 차량·서비스 적용 사례를 공개합니다\n· 차량·서비스 데이터를 AI 학습에 활용하는 '데이터 플라이휠' 기반 개발 전략을 소개합니다\n· AVP본부와 포티투닷 개발자의 기술 발표는 5개 분야에 걸쳐 약 30개 세션으로 구성됩니다\n· 참가자가 AI 음성 비서 '글레오 AI'를 써서 차량용 앱을 직접 만들어 보는 실습도 준비됩니다\n· 참가 신청은 플레오스 공식 홈페이지에서 할 수 있고, 사전 신청자는 현대차·포티투닷 일대일 채용 상담을 받을 수 있습니다\n\n———\n\n출처: 지피코리아\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #현대차 #플레오스 #자율주행 #포티투닷\n",
+   "comment": "영상: Pleos 공식 유튜브 「Sketch Film | Pleos 25」 https://www.youtube.com/watch?v=-uUT9Clkumw\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1223_3%EB%8B%A8_%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9/cover.jpg"
   }
  }
 }
