@@ -1,16 +1,7 @@
 {
  "updated_at": "2026-12-23T11:35:29.534344+09:00",
- "count": 5,
+ "count": 4,
  "items": [
-  {
-   "name": "[EN] 🎬 릴스 · 마세라티, 신형 V8 양산차에도 탑재",
-   "job": "EN_1221_3단_마세라티",
-   "kind": "reel",
-   "caption": "Maserati will also fit its new V8 Nettuno engine to series production cars.\n\n· The new V8 will first go into an ultra-high-priced limited model of fewer than 50 units, due to be revealed in 2028.\n· Maserati will take part in the 103rd Brussels Motor Show, held at Brussels Expo in Belgium from January 8 to 17.\n· The Tridente Concept was first revealed on the 10th at 'Maserati Day' in Modena, Italy, and reflects 'Emotional Modernity', a design philosophy inspired by the brand's 112-year history.\n· The GranCabrio Folgore makes 760 hp from three electric motors and an 800V electric architecture, with WLTP range per charge extended to over 540 km.\n· The Grecale Folgore delivers 550 hp and up to 580 km of WLTP range.\n· The Grecale Mezzanotte gets 21-inch Crio alloy wheels and will be sold in a limited run of 200 units in major European markets.\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Maserati #Nettuno #GranCabrio #Grecale\n",
-   "comment": "Video: Maserati on YouTube, “Maserati Tridente | A Manifesto of Emotional Modernity   ​ ​” https://www.youtube.com/watch?v=N1AFengQ_e4\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1221_3%EB%8B%A8_%EB%A7%88%EC%84%B8%EB%9D%BC%ED%8B%B0/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1221_3%EB%8B%A8_%EB%A7%88%EC%84%B8%EB%9D%BC%ED%8B%B0/cover.jpg"
-  },
   {
    "name": "🎬 릴스 · 현대차 N 아카이브 화재 발생",
    "job": "1222_3단_현대차N아카이브",
@@ -49,15 +40,6 @@
   }
  ],
  "by_name": {
-  "[EN] 🎬 릴스 · 마세라티, 신형 V8 양산차에도 탑재": {
-   "name": "[EN] 🎬 릴스 · 마세라티, 신형 V8 양산차에도 탑재",
-   "job": "EN_1221_3단_마세라티",
-   "kind": "reel",
-   "caption": "Maserati will also fit its new V8 Nettuno engine to series production cars.\n\n· The new V8 will first go into an ultra-high-priced limited model of fewer than 50 units, due to be revealed in 2028.\n· Maserati will take part in the 103rd Brussels Motor Show, held at Brussels Expo in Belgium from January 8 to 17.\n· The Tridente Concept was first revealed on the 10th at 'Maserati Day' in Modena, Italy, and reflects 'Emotional Modernity', a design philosophy inspired by the brand's 112-year history.\n· The GranCabrio Folgore makes 760 hp from three electric motors and an 800V electric architecture, with WLTP range per charge extended to over 540 km.\n· The Grecale Folgore delivers 550 hp and up to 580 km of WLTP range.\n· The Grecale Mezzanotte gets 21-inch Crio alloy wheels and will be sold in a limited run of 200 units in major European markets.\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Maserati #Nettuno #GranCabrio #Grecale\n",
-   "comment": "Video: Maserati on YouTube, “Maserati Tridente | A Manifesto of Emotional Modernity   ​ ​” https://www.youtube.com/watch?v=N1AFengQ_e4\n",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1221_3%EB%8B%A8_%EB%A7%88%EC%84%B8%EB%9D%BC%ED%8B%B0/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1221_3%EB%8B%A8_%EB%A7%88%EC%84%B8%EB%9D%BC%ED%8B%B0/cover.jpg"
-  },
   "🎬 릴스 · 현대차 N 아카이브 화재 발생": {
    "name": "🎬 릴스 · 현대차 N 아카이브 화재 발생",
    "job": "1222_3단_현대차N아카이브",
