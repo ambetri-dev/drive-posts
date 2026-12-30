@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T11:02:08.154304+09:00",
- "count": 4,
+ "updated_at": "2026-12-30T11:09:30.423914+09:00",
+ "count": 5,
  "items": [
   {
    "name": "[EN] 🎬 릴스 · BYD 초급속 충전소 중국 3000개 돌파",
@@ -37,6 +37,15 @@
    "comment": "Video: 테슬라 on YouTube, “Cybercab has launched in Miami” https://www.youtube.com/watch?v=ReU-yZ01OZo\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1229_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1229_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C/cover.jpg"
+  },
+  {
+   "name": "🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호",
+   "job": "1230_3단_일본국토교통성",
+   "kind": "reel",
+   "caption": "사이버캡 일본 진출에 청신호, 일본이 운전석 없는 차 안전기준을 개정했습니다.\n\n· 일본 국토교통성은 12월 25일 무인 자율주행차에 대응하는 자동차 안전기준을 개정했고, 차량 구조 관련 사항은 27일부터 시행됐습니다.\n· 운전석이 없고 수동 조작 시 최고속도가 6km/h 이하인 자율주행차는 스티어링 휠·페달 등 기존 안전기준 적용에서 제외됩니다.\n· 탑승 인원이 없는 무인 자율주행 트럭은 충돌 시험 등 일부 탑승자 보호 기준이 적용되지 않습니다.\n· 이번 개정은 6월 UNECE WP.29에서 채택된 국제기준을 반영한 것입니다.\n· 내년 1월 30일부터 신차에 L3·L4 자율주행 국제 안전기준이 적용되고, 기존 생산 차종에는 2028년 9월 1일부터 적용될 예정입니다.\n· 테슬라는 9월 일본에서 스티어링 휠과 페달이 없는 2인승 사이버캡을 처음 공개했으며, FSD는 유럽 12개국과 한국·호주 등에 도입됐지만 일본에서는 아직 승인받지 못했습니다.\n· 일본 정부는 2030 회계연도까지 자율주행 서비스 차량 1만 대 도입을 목표로 하고, 웨이모는 일본교통·GO와 함께 내년 도쿄 완전 무인 로보택시 상용 서비스를 목표로 합니다.\n\n———\n\n출처: 오토헤럴드\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #테슬라 #사이버캡 #자율주행 #웨이모\n",
+   "comment": "영상: 테슬라 공식 유튜브 「Road Trippin’ with FSD Supervised | Bay Area → LA」 https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
   }
  ],
  "by_name": {
@@ -75,6 +84,15 @@
    "comment": "Video: 테슬라 on YouTube, “Cybercab has launched in Miami” https://www.youtube.com/watch?v=ReU-yZ01OZo\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1229_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1229_3%EB%8B%A8_%ED%85%8C%EC%8A%AC%EB%9D%BC%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C/cover.jpg"
+  },
+  "🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호": {
+   "name": "🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호",
+   "job": "1230_3단_일본국토교통성",
+   "kind": "reel",
+   "caption": "사이버캡 일본 진출에 청신호, 일본이 운전석 없는 차 안전기준을 개정했습니다.\n\n· 일본 국토교통성은 12월 25일 무인 자율주행차에 대응하는 자동차 안전기준을 개정했고, 차량 구조 관련 사항은 27일부터 시행됐습니다.\n· 운전석이 없고 수동 조작 시 최고속도가 6km/h 이하인 자율주행차는 스티어링 휠·페달 등 기존 안전기준 적용에서 제외됩니다.\n· 탑승 인원이 없는 무인 자율주행 트럭은 충돌 시험 등 일부 탑승자 보호 기준이 적용되지 않습니다.\n· 이번 개정은 6월 UNECE WP.29에서 채택된 국제기준을 반영한 것입니다.\n· 내년 1월 30일부터 신차에 L3·L4 자율주행 국제 안전기준이 적용되고, 기존 생산 차종에는 2028년 9월 1일부터 적용될 예정입니다.\n· 테슬라는 9월 일본에서 스티어링 휠과 페달이 없는 2인승 사이버캡을 처음 공개했으며, FSD는 유럽 12개국과 한국·호주 등에 도입됐지만 일본에서는 아직 승인받지 못했습니다.\n· 일본 정부는 2030 회계연도까지 자율주행 서비스 차량 1만 대 도입을 목표로 하고, 웨이모는 일본교통·GO와 함께 내년 도쿄 완전 무인 로보택시 상용 서비스를 목표로 합니다.\n\n———\n\n출처: 오토헤럴드\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 차량 관련 소식을 쉽고 빠르게\n@d.rive_inc\n\n#자동차뉴스 #테슬라 #사이버캡 #자율주행 #웨이모\n",
+   "comment": "영상: 테슬라 공식 유튜브 「Road Trippin’ with FSD Supervised | Bay Area → LA」 https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
   }
  }
 }
