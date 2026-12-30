@@ -1,6 +1,6 @@
 {
  "updated_at": "2026-12-30T11:09:30.423914+09:00",
- "count": 5,
+ "count": 6,
  "items": [
   {
    "name": "[EN] 🎬 릴스 · BYD 초급속 충전소 중국 3000개 돌파",
@@ -46,6 +46,15 @@
    "comment": "영상: 테슬라 공식 유튜브 「Road Trippin’ with FSD Supervised | Bay Area → LA」 https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
+  },
+  {
+   "name": "[EN] 🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호",
+   "job": "EN_1230_3단_일본국토교통성",
+   "kind": "reel",
+   "caption": "Japan revises safety rules for cars with no driver's seat, a green light for Cybercab.\n\n· Japan's Ministry of Land, Infrastructure, Transport and Tourism revised its vehicle safety standards for driverless cars on December 25, and the vehicle structure changes took effect on the 27th.\n· Self-driving cars with no driver's seat and a top speed of 6km/h or less under manual control are exempt from existing rules such as steering wheel and pedal standards.\n· Unmanned self-driving trucks with no occupants are exempt from some occupant protection rules, including crash tests.\n· The revision reflects international standards adopted at UNECE WP.29 in June.\n· International L3/L4 autonomous driving safety standards will apply to new cars from January 30 next year, and to existing models from September 1, 2028.\n· Tesla first showed the two-seat Cybercab, with no steering wheel or pedals, in Japan in September. FSD has launched in 12 European countries, Korea and Australia, but is not yet approved in Japan.\n· The Japanese government aims to deploy 10,000 autonomous service vehicles by fiscal year 2030, and Waymo, with Nihon Kotsu and GO, aims to launch a fully driverless commercial robotaxi service in Tokyo next year.\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Tesla #Cybercab #Japan #Waymo\n",
+   "comment": "Video: 테슬라 on YouTube, “Road Trippin’ with FSD Supervised | Bay Area → LA” https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
   }
  ],
  "by_name": {
@@ -93,6 +102,15 @@
    "comment": "영상: 테슬라 공식 유튜브 「Road Trippin’ with FSD Supervised | Bay Area → LA」 https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
    "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
+  },
+  "[EN] 🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호": {
+   "name": "[EN] 🎬 릴스 · 테슬라 사이버캡 일본 진출 청신호",
+   "job": "EN_1230_3단_일본국토교통성",
+   "kind": "reel",
+   "caption": "Japan revises safety rules for cars with no driver's seat, a green light for Cybercab.\n\n· Japan's Ministry of Land, Infrastructure, Transport and Tourism revised its vehicle safety standards for driverless cars on December 25, and the vehicle structure changes took effect on the 27th.\n· Self-driving cars with no driver's seat and a top speed of 6km/h or less under manual control are exempt from existing rules such as steering wheel and pedal standards.\n· Unmanned self-driving trucks with no occupants are exempt from some occupant protection rules, including crash tests.\n· The revision reflects international standards adopted at UNECE WP.29 in June.\n· International L3/L4 autonomous driving safety standards will apply to new cars from January 30 next year, and to existing models from September 1, 2028.\n· Tesla first showed the two-seat Cybercab, with no steering wheel or pedals, in Japan in September. FSD has launched in 12 European countries, Korea and Australia, but is not yet approved in Japan.\n· The Japanese government aims to deploy 10,000 autonomous service vehicles by fiscal year 2030, and Waymo, with Nihon Kotsu and GO, aims to launch a fully driverless commercial robotaxi service in Tokyo next year.\n\n———\n\nSource: Auto Herald\n\n———\n\n𝗗,𝗥𝗜𝗩𝗘 Korean car news, made simple\n@d.rive_inc_global\n\n#carnews #Tesla #Cybercab #Japan #Waymo\n",
+   "comment": "Video: 테슬라 on YouTube, “Road Trippin’ with FSD Supervised | Bay Area → LA” https://www.youtube.com/watch?v=bQnY_0_ZD60\n",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/drive-posts/main/queue/EN_1230_3%EB%8B%A8_%EC%9D%BC%EB%B3%B8%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%84%B1/cover.jpg"
   }
  }
 }
